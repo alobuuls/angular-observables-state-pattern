@@ -1,27 +1,148 @@
-# Observable2
+# 🚀 Angular Observables State Pattern
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.2.18.
+Aplicación desarrollada en **Angular 12** que demuestra diferentes formas de comunicación entre componentes y manejo de estado utilizando RxJS.
 
-## Development server
+El proyecto incluye comunicación con `@Input`, `@Output` y estado compartido con `BehaviorSubject`.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## ⚙️ Requisitos del sistema
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Antes de ejecutar el proyecto, asegúrate de tener instalado:
 
-## Build
+- 📦 **Node.js:** `v14.x` o `v16.x` *(preferiblemente v14.21.3)*
+- 📦 **npm:** `v6+`
+- 🅰️ **Angular CLI:** `v12.x`
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## 🔍 Verificar versiones instaladas
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+node -v
+npm -v
+ng version
+```
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## 🚀 Instalación del proyecto
 
-## Further help
+### 1️⃣ Clonar el repositorio
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+git clone <URL_DEL_REPO>
+cd observable2
+```
+
+### 2️⃣ Instalar dependencias
+
+```bash
+npm install
+```
+
+---
+
+## ▶️ Ejecutar el proyecto
+
+```bash
+ng serve
+```
+
+Luego abre:
+
+```bash
+http://localhost:4200
+```
+
+---
+
+## 🧠 Arquitectura del proyecto
+
+Este proyecto muestra tres patrones de comunicación:
+
+### 📌 Page 1 (Emitter)
+
+- Envía datos usando `@Output`
+- Interactúa con el estado global
+
+### 📌 Page 2 (Subscriber clásico)
+
+- Se suscribe manualmente al Observable
+- Usa `Subscription` y `ngOnDestroy`
+
+### 📌 Page 3 (Reactive)
+
+- Usa `async pipe`
+- Emite y recibe estado simultáneamente
+
+---
+
+## 📦 Componentes
+
+### 📦 FormComponent
+
+- Emite datos hacia el padre
+- Usa `@Input` + `@Output`
+
+### 📦 CardComponent
+
+- Renderiza listas de datos
+- Recibe datos vía `@Input`
+
+---
+
+## ⚙️ Funcionalidades principales
+
+- 🔄 Comunicación entre componentes
+- 📡 Estado compartido con `BehaviorSubject`
+- 🧠 Manejo de arrays reactivos
+- 📤 `@Input` / `@Output` communication
+- ⚡ `async pipe` vs subscription manual
+- 🧩 Reutilización de componentes
+
+---
+
+## 🧰 Tecnologías utilizadas
+
+- 🅰️ Angular 12
+- ⚡ TypeScript
+- 🔄 RxJS (BehaviorSubject)
+- 🌐 Angular Forms
+
+---
+
+## 📁 Estructura del proyecto
+
+```bash
+src/app/
+├── components/
+│   ├── form/
+│   ├── card/
+├── pages/
+│   ├── page-one/
+│   ├── page-two/
+│   ├── page-three/
+├── services/
+│   └── state.service.ts
+├── interfaces/
+│   └── data.interface.ts
+├── routes.ts
+```
+
+---
+
+## 🔥 Conceptos implementados
+
+- BehaviorSubject con arrays
+- Component communication patterns
+- `@Input` / `@Output`
+- async pipe vs subscribe manual
+- RxJS state updates (immutable arrays)
+- Angular reactive architecture basics
+
+---
+
+## 📄 Licencia
+
+Proyecto educativo para aprender patrones de comunicación y estado en Angular.
