@@ -1,0 +1,142 @@
+/* =========================
+  ESTILOS GENERALES
+========================= */
+
+/*
+  Fondo de la página y fuente principal
+*/
+body {
+  background-color: #f4f7fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* =========================
+  TÍTULO
+========================= */
+
+/*
+  Estilo del título principal
+*/
+h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+
+/* =========================
+  TEXTO DESTACADO
+========================= */
+
+/*
+  Texto "Yo emito"
+*/
+b {
+  display: inline-block;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #6c63ff;
+}
+
+
+/* =========================
+  CONTENEDOR PRINCIPAL
+========================= */
+
+/*
+  Caja que contiene el formulario
+*/
+div {
+  width: 350px;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 18px;
+
+  /* Sombra suave */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+  LABEL
+========================= */
+
+/*
+  Organización vertical del label e input
+*/
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #555;
+}
+
+
+/* =========================
+  INPUT
+========================= */
+
+/*
+  Estilo base del input
+*/
+input {
+  padding: 12px;
+  border: 2px solid #dfe6e9;
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+
+  /* Animación suave */
+  transition: all 0.3s ease;
+}
+
+
+/*
+  Estilo cuando el usuario hace focus
+*/
+input:focus {
+  border-color: #6c63ff;
+  /* Brillo suave */
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.3);
+}
+
+
+/* =========================
+  BOTÓN
+========================= */
+
+/*
+  Estilo principal del botón
+*/
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6c63ff, #8e7dff);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+/*
+  Efecto hover
+*/
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(108, 99, 255, 0.3);
+}
+
+
+/*
+  Efecto al hacer click
+*/
+button:active {
+  transform: scale(0.98);
+}

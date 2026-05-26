@@ -1,0 +1,15 @@
+<h1>
+  Page 3
+</h1>
+
+<b>
+  Yo emito y recibo
+</b>
+
+<app-form (emmitClickFromChild)="emit($event)" [data]="newName"></app-form>
+
+<hr>
+
+<ng-container *ngIf="namesState$ | async as name">
+  <app-card [arr]="name"></app-card>
+</ng-container>

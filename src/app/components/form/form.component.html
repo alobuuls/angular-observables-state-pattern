@@ -1,0 +1,10 @@
+<div>
+  <label>
+    Inserte nombre
+    <input type="text" [(ngModel)]="data">
+  </label>
+
+  <button (click)="sendDataToParent(data)">
+    Enviar
+  </button>
+</div>

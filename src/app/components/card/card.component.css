@@ -1,0 +1,74 @@
+/* =========================
+  ESTILOS GENERALES
+========================= */
+
+/*
+  Fondo general y tipografía principal
+*/
+body {
+  background-color: #f4f7fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* =========================
+  TÍTULO
+========================= */
+
+/*
+  Título principal de la página
+*/
+h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+
+/* =========================
+  TEXTO DESTACADO
+========================= */
+
+/*
+  Texto "Yo recibo"
+*/
+b {
+  display: inline-block;
+  margin-bottom: 20px;
+
+  font-size: 1.1rem;
+  color: #6c63ff;
+}
+
+
+/* =========================
+  ITEMS RECIBIDOS
+========================= */
+
+/*
+  Cada nombre recibido
+*/
+div {
+  width: 320px;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  background-color: #ffffff;
+  border-left: 6px solid #6c63ff;
+  border-radius: 12px;
+  color: #2d3436;
+  font-size: 1rem;
+  font-weight: 500;
+  /* Sombra suave */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  /* Animación */
+  transition: all 0.3s ease;
+}
+
+
+/*
+  Efecto al pasar el mouse
+*/
+div:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 18px rgba(108, 99, 255, 0.15);
+}
