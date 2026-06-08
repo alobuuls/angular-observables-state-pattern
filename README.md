@@ -1,22 +1,67 @@
-# 🚀 Angular Observables State Pattern
+<h1 align="center">🔄 Angular Observables State Pattern</h1>
 
-Aplicación desarrollada en **Angular 12** que demuestra diferentes formas de comunicación entre componentes y manejo de estado utilizando RxJS.
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-12-DD0031?logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-4.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/RxJS-State%20Management-B7178C" alt="RxJS" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen" alt="Completed" />
+</p>
 
-El proyecto incluye comunicación con `@Input`, `@Output` y estado compartido con `BehaviorSubject`.
+<p align="center">
+  <a href="https://github.com/alobuuls/angular-observables-state-pattern" target="_blank"><img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" alt="Repository" /></a>
+  <a href="https://github.com/alobuuls/angular-observables-state-pattern/stargazers" target="_blank"><img src="https://img.shields.io/github/stars/alobuuls/angular-observables-state-pattern?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/alobuuls/angular-observables-state-pattern/commits/main" target="_blank"><img src="https://img.shields.io/github/last-commit/alobuuls/angular-observables-state-pattern" alt="Last Commit" /></a>
+</p>
 
 ---
 
-## ⚙️ Requisitos del sistema
+## 📑 Table of Contents
 
-Antes de ejecutar el proyecto, asegúrate de tener instalado:
+* [🔄 Angular Observables State Pattern](#-angular-observables-state-pattern)
 
-- 📦 **Node.js:** `v14.x` o `v16.x` *(preferiblemente v14.21.3)*
-- 📦 **npm:** `v6+`
-- 🅰️ **Angular CLI:** `v12.x`
+  * [🌐 Live Demo](#-live-demo)
+  * [📖 Description](#-description)
+  * [⚙️ System Requirements](#️-system-requirements)
+  * [🚀 Project Installation](#-project-installation)
+  * [▶️ Run the Project](#️-run-the-project)
+  * [🧠 Project Architecture](#-project-architecture)
+  * [✨ Features](#-features)
+  * [🛠 Technologies Used](#-technologies-used)
+  * [📁 Project Structure](#-project-structure)
+  * [🔥 Best Practices Implemented](#-best-practices-implemented)
+  * [🎯 Project Goal](#-project-goal)
+  * [📄 License](#-license)
 
 ---
 
-## 🔍 Verificar versiones instaladas
+## 🌐 Live Demo
+
+🔗 https://alobuuls.github.io/angular-observables-state-pattern/
+
+---
+
+## 📖 Description
+
+> [!NOTE]
+> Angular 12 application that demonstrates multiple component communication patterns and state management techniques using RxJS and BehaviorSubject.
+
+The project explores communication through `@Input`, `@Output`, shared services, manual subscriptions, and the Async Pipe while following Angular best practices and reusable component architecture.
+
+---
+
+## ⚙️ System Requirements
+
+Before running the project, make sure you have installed:
+
+* 📦 **Node.js:** `v12.14.x – v14.x` *(recommended: v14.21.3 LTS)*
+* 📦 **npm:** `v6+`
+* 🅰️ **Angular CLI:** `v12.x`
+
+---
+
+## 🔍 Verify Installed Versions
+
+Run the following commands in your terminal:
 
 ```bash
 node -v
@@ -26,16 +71,17 @@ ng version
 
 ---
 
-## 🚀 Instalación del proyecto
+## 🚀 Project Installation
 
-### 1️⃣ Clonar el repositorio
+### 1️⃣ Clone the repository
 
 ```bash
-git clone <URL_DEL_REPO>
-cd observable2
+git clone git@github.com:alobuuls/angular-observables-state-pattern.git
+
+cd angular-observables-state-pattern
 ```
 
-### 2️⃣ Instalar dependencias
+### 2️⃣ Install dependencies
 
 ```bash
 npm install
@@ -43,106 +89,182 @@ npm install
 
 ---
 
-## ▶️ Ejecutar el proyecto
+## ▶️ Run the Project
+
+Start the development server:
 
 ```bash
 ng serve
 ```
 
-Luego abre:
+Then open:
 
-```bash
+```text
 http://localhost:4200
 ```
 
 ---
 
-## 🧠 Arquitectura del proyecto
+## 🧠 Project Architecture
 
-Este proyecto muestra tres patrones de comunicación:
+The application follows a modular communication architecture focused on RxJS observables and reusable Angular components.
 
-### 📌 Page 1 (Emitter)
+### 📦 State Service
 
-- Envía datos usando `@Output`
-- Interactúa con el estado global
+Responsible for:
 
-### 📌 Page 2 (Subscriber clásico)
+* Shared state management
+* BehaviorSubject implementation
+* Observable streams
+* State updates
+* Component synchronization
 
-- Se suscribe manualmente al Observable
-- Usa `Subscription` y `ngOnDestroy`
+### 📦 Page One
 
-### 📌 Page 3 (Reactive)
+Responsible for:
 
-- Usa `async pipe`
-- Emite y recibe estado simultáneamente
+* Data emission
+* State updates
+* Parent-child communication
+
+### 📦 Page Two
+
+Responsible for:
+
+* Manual observable subscriptions
+* Subscription lifecycle management
+* Reactive data consumption
+
+### 📦 Page Three
+
+Responsible for:
+
+* Async Pipe implementation
+* Reactive state updates
+* Observable-based rendering
+
+### 📦 Form Component
+
+Responsible for:
+
+* User input management
+* Event emission
+* Reusable form logic
+
+### 📦 Card Component
+
+Responsible for:
+
+* Data presentation
+* Reusable UI rendering
+* Input-based communication
 
 ---
 
-## 📦 Componentes
+## ✨ Features
 
-### 📦 FormComponent
-
-- Emite datos hacia el padre
-- Usa `@Input` + `@Output`
-
-### 📦 CardComponent
-
-- Renderiza listas de datos
-- Recibe datos vía `@Input`
-
----
-
-## ⚙️ Funcionalidades principales
-
-- 🔄 Comunicación entre componentes
-- 📡 Estado compartido con `BehaviorSubject`
-- 🧠 Manejo de arrays reactivos
-- 📤 `@Input` / `@Output` communication
-- ⚡ `async pipe` vs subscription manual
-- 🧩 Reutilización de componentes
+* 🔄 Shared state with BehaviorSubject
+* 📡 Observable-based communication
+* 📤 @Output event emission
+* 📥 @Input property binding
+* ⚡ Async Pipe implementation
+* 🔔 Manual subscription management
+* 🧩 Reusable Angular components
+* 🧠 Reactive state updates
+* 📦 Service-based architecture
+* 🎯 Strong typing with TypeScript
+* 🚀 Component communication patterns
 
 ---
 
-## 🧰 Tecnologías utilizadas
+## 🛠 Technologies Used
 
-- 🅰️ Angular 12
-- ⚡ TypeScript
-- 🔄 RxJS (BehaviorSubject)
-- 🌐 Angular Forms
+| Technology      | Purpose              |
+| --------------- | -------------------- |
+| Angular 12      | Framework            |
+| TypeScript      | Application Logic    |
+| RxJS            | Reactive Programming |
+| BehaviorSubject | State Management     |
+| Angular Forms   | Form Handling        |
+| Angular Router  | Navigation           |
+| HTML5           | Structure            |
+| CSS3            | Styling              |
 
 ---
 
-## 📁 Estructura del proyecto
+## 📁 Project Structure
 
-```bash
-src/app/
-├── components/
-│   ├── form/
-│   ├── card/
-├── pages/
-│   ├── page-one/
-│   ├── page-two/
-│   ├── page-three/
-├── services/
-│   └── state.service.ts
-├── interfaces/
-│   └── data.interface.ts
-├── routes.ts
+```text
+angular-observables-state-pattern/
+
+├── src/
+│
+├── app/
+│   │
+│   ├── components/
+│   │   ├── card/
+│   │   └── form/
+│   │
+│   ├── pages/
+│   │   ├── page-one/
+│   │   ├── page-two/
+│   │   └── page-three/
+│   │
+│   ├── services/
+│   │   └── state.service.ts
+│   │
+│   ├── interfaces/
+│   │   └── data.interface.ts
+│   │
+│   ├── routes.ts
+│   └── app.module.ts
+│
+├── environments/
+│   ├── environment.ts
+│   └── environment.prod.ts
+│
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
 ```
 
 ---
 
-## 🔥 Conceptos implementados
+## 🔥 Best Practices Implemented
 
-- BehaviorSubject con arrays
-- Component communication patterns
-- `@Input` / `@Output`
-- async pipe vs subscribe manual
-- RxJS state updates (immutable arrays)
-- Angular reactive architecture basics
+* Reactive programming with RxJS
+* Centralized state management
+* Separation of concerns
+* Component communication patterns
+* Smart use of Async Pipe
+* Subscription lifecycle management
+* Strong typing with TypeScript interfaces
+* Reusable component architecture
+* Service abstraction
+* Scalable Angular organization
 
 ---
 
-## 📄 Licencia
+## 🎯 Project Goal
 
-Proyecto educativo para aprender patrones de comunicación y estado en Angular.
+Practice and strengthen Angular communication and state management concepts through the implementation of different reactive patterns:
+
+* RxJS Fundamentals
+* BehaviorSubject
+* Shared State Management
+* @Input / @Output Communication
+* Async Pipe
+* Observable Subscriptions
+* Component Architecture
+* Angular Services
+* Dependency Injection
+* Front-End Architecture
+
+---
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes.
+
+Created by **Alondra Francisco**.
